@@ -1,0 +1,2 @@
+# Kaizen
+proyecto kaizen
